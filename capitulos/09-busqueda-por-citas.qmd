@@ -109,7 +109,7 @@ Dónde buscarla:
 
 | Tipo | Fuentes |
 |---|---|
-| Tesis | Repositorios institucionales, SNRD y CONICET Digital (Argentina), La Referencia, OATD, NDLTD, TESEO (España) |
+| Tesis | Repositorios institucionales, SNRD y CONICET Digital (Argentina), LA Referencia, OATD, NDLTD, TESEO (España) |
 | Organismos regionales e internacionales | CEPAL (repositorio digital), OPS/OMS (IRIS), UNESCO (UNESDOC), UNICEF, Banco Mundial (*Open Knowledge Repository*), BID, OCDE |
 | Ciencias sociales | Biblioteca virtual de CLACSO, SSRN, RePEc |
 | Salud | Registros de ensayos (ClinicalTrials.gov, ICTRP de la OMS), BVS |

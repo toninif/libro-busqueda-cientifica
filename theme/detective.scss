@@ -187,6 +187,25 @@ table {
   }
 }
 
+// En pantallas angostas, las tablas anchas se desplazan dentro de su marco
+// y las direcciones y cadenas largas se parten en varios renglones
+@media (max-width: 767.98px) {
+  main table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  main p,
+  main li {
+    overflow-wrap: anywhere;
+  }
+
+  main p code,
+  main li code {
+    white-space: normal;
+  }
+}
+
 // Código y cadenas de búsqueda: evidencia mecanografiada
 div.sourceCode,
 pre {

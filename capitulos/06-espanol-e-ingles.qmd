@@ -97,7 +97,7 @@ Un mismo concepto puede tener varios equivalentes, con matices de uso:
 | Español | Inglés (variantes frecuentes) |
 |---|---|
 | docente | teacher, educator, instructor, faculty (en universidades de EE. UU.), lecturer (Reino Unido) |
-| deserción / abandono escolar | school dropout, early school leaving, student attrition, school completion |
+| deserción / abandono escolar | school dropout, early school leaving, student attrition (y su opuesto, school completion) |
 | adultos mayores | older adults, older people, elderly, aged (descriptor MeSH) |
 | violencia de género | gender-based violence, intimate partner violence, violence against women, domestic violence |
 | consumo problemático | problematic use, substance misuse, harmful use, addiction |
@@ -120,7 +120,7 @@ El español no es uno solo. Una búsqueda en bases regionales tiene que consider
 ## 6.7 Trucos específicos del español
 
 - **Acentos.** Muchas bases ignoran las tildes (*educación* = *educacion*), pero no todas. Si dudás, probá ambas formas o usá truncamiento antes de la tilde: `educaci*`.
-- **Género gramatical.** El truncamiento cubre femenino, masculino y plural: `alumn*` (alumno, alumna, alumnos, alumnas), `niñ*` (niño, niña, niñez), `docente*`, `adolescen*`.
+- **Género gramatical.** El truncamiento cubre femenino, masculino y plural: `alumn*` (alumno, alumna, alumnos, alumnas, aunque en inglés también trae *alumni*, que son egresados), `niñ*` (niño, niña, niñez), `docente*`, `adolescen*`.
 - **Raíces compartidas con el inglés.** Algunas raíces sirven para ambos idiomas: `adolescen*` recupera *adolescente, adolescencia, adolescent, adolescence*; `psicolog*` recupera palabras en español (*psicología, psicológico*) pero no en inglés (*psychology*); para el inglés necesitás `psycholog*`.
 - **La letra ñ.** Algunos sistemas antiguos la reemplazan por *n*. Si no encontrás nada con *niños*, probá *ninos*.
 - **Siglas.** Las siglas cambian con el idioma: *TDAH/ADHD*, *TEA/ASD*, *VIH/HIV*, *OMS/WHO*, *TIC/ICT*. Incluí las dos.
@@ -156,7 +156,7 @@ A veces el objetivo específico es encontrar antecedentes de un contexto geográ
 
 - Agregá un bloque de concepto geográfico: `(Argentina OR "Latin America" OR Latinoamérica OR "América Latina" OR Chile OR Uruguay OR ...)`.
 - En Scopus y Web of Science podés filtrar por **país de afiliación** de los autores (no es lo mismo que el país donde se hizo el estudio, pero se aproxima).
-- Las bases regionales ya están sesgadas a favor de la región: úsalas como fuente principal para este objetivo.
+- Las bases regionales ya están sesgadas a favor de la región: usalas como fuente principal para este objetivo.
 
 ## 6.10 Reportar los idiomas en el método
 

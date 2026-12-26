@@ -63,4 +63,4 @@ En *Settings → Pages*, la fuente tiene que ser **Deploy from a branch → `gh-
 
 ## Estado
 
-Primera versión completa, septiembre de 2026. El capítulo 10 (inteligencia artificial) y el Anexo C (recursos) son los que envejecen más rápido y conviene revisarlos cada cuatrimestre.
+Primera versión completa, septiembre de 2026. Revisión final, diciembre de 2026. El capítulo 10 (inteligencia artificial) y el Anexo C (recursos) son los que envejecen más rápido y conviene revisarlos cada cuatrimestre.

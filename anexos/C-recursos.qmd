@@ -1,6 +1,6 @@
 # Anexo C. Directorio de recursos
 
-Direcciones a septiembre de 2026. Pueden cambiar: si un enlace no funciona, buscá el nombre del recurso. Para los recursos de suscripción, ingresá desde la página de tu biblioteca.
+Direcciones a diciembre de 2026. Pueden cambiar: si un enlace no funciona, buscá el nombre del recurso. Para los recursos de suscripción, ingresá desde la página de tu biblioteca.
 
 **Acceso:** 🟢 gratuito · 🟡 gratuito con límites o registro · 🔴 suscripción (consultá tu biblioteca)
 
@@ -26,12 +26,12 @@ Direcciones a septiembre de 2026. Pueden cambiar: si un enlace no funciona, busc
 |---|---|---|---|
 | PubMed | Salud | 🟢 | https://pubmed.ncbi.nlm.nih.gov |
 | Cochrane Library | Salud (revisiones) | 🟡 | https://www.cochranelibrary.com |
-| Epistemonikos | Salud (revisiones; multilingüe) | 🟢 | https://www.epistemonikos.org |
+| Epistemonikos | Salud (revisiones; multilingüe) | 🟡 | https://www.epistemonikos.org |
 | Campbell Collaboration | Ciencias sociales, educación (revisiones) | 🟢 | https://www.campbellcollaboration.org |
 | ERIC | Educación | 🟢 | https://eric.ed.gov |
 | APA PsycInfo | Psicología | 🔴 | (vía EBSCOhost, Ovid o ProQuest) |
 | IEEE Xplore | Ingeniería | 🔴 | https://ieeexplore.ieee.org |
-| ACM Digital Library | Informática | 🟡 | https://dl.acm.org |
+| ACM Digital Library | Informática | 🟢 | https://dl.acm.org |
 | dblp | Informática | 🟢 | https://dblp.org |
 | RePEc / IDEAS | Economía | 🟢 | https://ideas.repec.org |
 | SSRN | Ciencias sociales, derecho, economía | 🟢 | https://www.ssrn.com |
@@ -46,7 +46,7 @@ Direcciones a septiembre de 2026. Pueden cambiar: si un enlace no funciona, busc
 | Dialnet | 🟡 | https://dialnet.unirioja.es |
 | Latindex | 🟢 | https://www.latindex.org |
 | Biblat | 🟢 | https://biblat.unam.mx |
-| La Referencia | 🟢 | https://www.lareferencia.info |
+| LA Referencia | 🟢 | https://www.lareferencia.info |
 | Sistema Nacional de Repositorios Digitales (Argentina) | 🟢 | https://repositoriosdigitales.mincyt.gob.ar |
 | CONICET Digital | 🟢 | https://ri.conicet.gov.ar |
 | Biblioteca Electrónica de Ciencia y Tecnología (Argentina) | 🔴 institucional | https://biblioteca.sicyt.gob.ar |
@@ -58,9 +58,9 @@ Direcciones a septiembre de 2026. Pueden cambiar: si un enlace no funciona, busc
 |---|---|---|
 | OATD | Tesis (internacional) | https://oatd.org |
 | NDLTD | Tesis (internacional) | https://ndltd.org |
-| TESEO | Tesis doctorales (España) | https://www.educacion.gob.es/teseo |
+| TESEO | Tesis doctorales (España) | https://aplicaciones.ciencia.gob.es/teseo |
 | arXiv | Preprints (física, matemática, informática) | https://arxiv.org |
-| PsyArXiv | Preprints (psicología) | https://osf.io/preprints/psyarxiv |
+| PsyArXiv | Preprints (psicología) | https://www.psyarxiv.org |
 | SocArXiv | Preprints (ciencias sociales) | https://osf.io/preprints/socarxiv |
 | medRxiv | Preprints (salud) | https://www.medrxiv.org |
 | SciELO Preprints | Preprints (Iberoamérica) | https://preprints.scielo.org |
@@ -93,11 +93,13 @@ Direcciones a septiembre de 2026. Pueden cambiar: si un enlace no funciona, busc
 | PROSPERO | Registro de protocolos (salud) | https://www.crd.york.ac.uk/prospero |
 | OSF Registries | Registro de protocolos (cualquier área) | https://osf.io/registries |
 | Cochrane Handbook | Método | https://training.cochrane.org/handbook |
-| Polyglot Search Translator | Traducir cadenas entre bases | https://sr-accelerator.com/#/polyglot |
+| Polyglot Search Translator | Traducir cadenas entre bases | https://polyglot.sr-accelerator.com |
 | citationchaser | Búsqueda por citas | https://estech.shinyapps.io/citationchaser/ |
 | Rayyan | Cribado | https://www.rayyan.ai |
 | Covidence | Cribado y extracción | https://www.covidence.org |
 | ASReview | Cribado con aprendizaje activo | https://asreview.nl |
+
+Desde el 16 de noviembre de 2026, OSF no permite crear proyectos nuevos, y los existentes van a quedar en modo de solo lectura el 19 de febrero de 2027. El registro de protocolos en OSF Registries sigue funcionando.
 
 ## C.7 Mapas de citas
 
@@ -106,11 +108,11 @@ Direcciones a septiembre de 2026. Pueden cambiar: si un enlace no funciona, busc
 | Connected Papers | https://www.connectedpapers.com |
 | Litmaps | https://www.litmaps.com |
 | ResearchRabbit | https://www.researchrabbit.ai |
-| Inciteful | https://inciteful.xyz |
+| Inciteful | https://incitefulmed.com/academic/ |
 
 ## C.8 Herramientas con inteligencia artificial (capítulo 10)
 
-Listado orientativo a septiembre de 2026. Revisá las condiciones de uso y privacidad de cada una y la política de tu institución.
+Listado orientativo a diciembre de 2026. Revisá las condiciones de uso y privacidad de cada una y la política de tu institución.
 
 | Recurso | Tipo | Enlace |
 |---|---|---|
@@ -119,7 +121,7 @@ Listado orientativo a septiembre de 2026. Revisá las condiciones de uso y priva
 | SciSpace | Buscador y lectura asistida | https://scispace.com |
 | Undermind | Búsqueda académica en profundidad | https://www.undermind.ai |
 | Scite | Contexto de las citas | https://scite.ai |
-| NotebookLM | Lectura asistida sobre tus documentos | https://notebooklm.google.com |
+| Gemini Notebook (antes NotebookLM) | Lectura asistida sobre tus documentos | https://notebook.google.com |
 | Perplexity | Asistente con búsqueda web | https://www.perplexity.ai |
 | Asistentes generales (ChatGPT, Claude, Gemini, Copilot) | Asistentes conversacionales | — |
 

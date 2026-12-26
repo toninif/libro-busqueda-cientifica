@@ -53,7 +53,7 @@ Cuando una cadena combina `AND` y `OR`, los **paréntesis** indican qué se resu
 mindfulness OR meditación AND estrés
 ```
 
-¿Significa "(mindfulness o meditación) y estrés" o "mindfulness o (meditación y estrés)"? Depende de la base: cada una tiene su propio orden de precedencia. Por ejemplo, en Scopus `OR` se resuelve antes que `AND`, mientras que otras bases resuelven `AND` primero o leen de izquierda a derecha. La solución es no depender de esas reglas:
+¿Significa "(mindfulness o meditación) y estrés" o "mindfulness o (meditación y estrés)"? Depende de la base: cada una tiene su propio orden de precedencia. Por ejemplo, en Scopus `OR` se resuelve antes que `AND`, mientras que otras bases resuelven `AND` primero o, como PubMed, leen de izquierda a derecha. Además, esas reglas pueden cambiar: Elsevier anunció para 2026 una modificación del orden de Scopus. La solución es no depender de ellas:
 
 ```text
 (mindfulness OR meditación) AND estrés
@@ -185,7 +185,7 @@ mindfulness "university students" OR "college students" "academic stress"
 ```
 
 ::: {.callout-note title="Traducir cadenas entre bases"}
-Existen herramientas que convierten automáticamente la sintaxis de una base a otra, como **Polyglot Search Translator** (del proyecto *SR-Accelerator*). Ahorran tiempo, pero no traducen los descriptores entre tesauros (MeSH ≠ APA ≠ Emtree): eso hay que hacerlo a mano. También podés pedírselo a un asistente de IA, siempre verificando el resultado (capítulo 10).
+Existen herramientas que convierten automáticamente la sintaxis de una base a otra, como **Polyglot Search Translator** (del proyecto *SR-Accelerator*, que hoy se llama *TERA*). Ahorran tiempo, pero no traducen los descriptores entre tesauros (MeSH ≠ APA ≠ Emtree): eso hay que hacerlo a mano. También podés pedírselo a un asistente de IA, siempre verificando el resultado (capítulo 10).
 :::
 
 ## 5.6 Resumen de sintaxis por base

@@ -6,15 +6,15 @@ Referencias citadas en la guía, en formato APA 7 adaptado al español. Por razo
 
 ## D.1 Referencias citadas
 
-American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7.ª ed.). https://doi.org/10.1037/0000165-000
+Amano, T., Berdejo-Espinola, V., Christie, A. P., et al. (2021). Tapping into non-English-language science for the conservation of global biodiversity. *PLOS Biology, 19*(10), e3001296. https://doi.org/10.1371/journal.pbio.3001296
 
 Amano, T., González-Varo, J. P., y Sutherland, W. J. (2016). Languages are still a major barrier to global science. *PLOS Biology, 14*(12), e2000933. https://doi.org/10.1371/journal.pbio.2000933
 
-Amano, T., Berdejo-Espinola, V., Christie, A. P., et al. (2021). Tapping into non-English-language science for the conservation of global biodiversity. *PLOS Biology, 19*(10), e3001296. https://doi.org/10.1371/journal.pbio.3001296
+American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7.ª ed.). https://doi.org/10.1037/0000165-000
 
 Aromataris, E., Lockwood, C., Porritt, K., Pilla, B., y Jordan, Z. (Eds.). (2024). *JBI manual for evidence synthesis*. JBI. https://doi.org/10.46658/JBIMES-24-01
 
-Blakeslee, S. (2004). The CRAAP test. *LOEX Quarterly, 31*(3), 6-7.
+Blakeslee, S. (2004). The CRAAP test. *LOEX Quarterly, 31*(3), 6-7. https://commons.emich.edu/loexquarterly/vol31/iss3/4
 
 Booth, A. (2006). Clear and present questions: Formulating questions for evidence based practice. *Library Hi Tech, 24*(3), 355-368. https://doi.org/10.1108/07378830610692127
 
@@ -26,7 +26,7 @@ Cooke, A., Smith, D., y Booth, A. (2012). Beyond PICO: The SPIDER tool for quali
 
 Denyer, D., Tranfield, D., y van Aken, J. E. (2008). Developing design propositions through research synthesis. *Organization Studies, 29*(3), 393-413. https://doi.org/10.1177/0170840607088020
 
-Egger, M., Zellweger-Zähner, T., Schneider, M., Junker, C., Lengeler, C., y Antes, G. (1997). Language bias in randomised controlled trials published in English and German. *The Lancet, 350*(9074), 326-329.
+Egger, M., Zellweger-Zähner, T., Schneider, M., Junker, C., Lengeler, C., y Antes, G. (1997). Language bias in randomised controlled trials published in English and German. *The Lancet, 350*(9074), 326-329. https://doi.org/10.1016/S0140-6736(97)02419-7
 
 Flemyng, E., Noel-Storr, A., Macura, B., et al. (2025). Position statement on artificial intelligence (AI) use in evidence synthesis across Cochrane, the Campbell Collaboration, JBI and the Collaboration for Environmental Evidence 2025. *Environmental Evidence, 14*, 20. https://doi.org/10.1186/s13750-025-00374-5
 
@@ -52,7 +52,7 @@ Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Revi
 
 Landis, J. R., y Koch, G. G. (1977). The measurement of observer agreement for categorical data. *Biometrics, 33*(1), 159-174. https://doi.org/10.2307/2529310
 
-McAdoo, T. (2023, 7 de abril). *How to cite ChatGPT*. APA Style Blog. https://apastyle.apa.org/blog/how-to-cite-chatgpt
+McAdoo, T., Denneny, S., y Lee, C. (2025, 9 de septiembre). *Citing generative AI in APA Style: Part 1—Reference formats*. APA Style Blog. https://apastyle.apa.org/blog/cite-generative-ai-references
 
 McGowan, J., Sampson, M., Salzwedel, D. M., Cogo, E., Foerster, V., y Lefebvre, C. (2016). PRESS Peer Review of Electronic Search Strategies: 2015 guideline statement. *Journal of Clinical Epidemiology, 75*, 40-46. https://doi.org/10.1016/j.jclinepi.2016.01.021
 
@@ -64,7 +64,7 @@ Page, M. J., McKenzie, J. E., Bossuyt, P. M., et al. (2021a). The PRISMA 2020 st
 
 Page, M. J., McKenzie, J. E., Bossuyt, P. M., et al. (2021b). Declaración PRISMA 2020: una guía actualizada para la publicación de revisiones sistemáticas. *Revista Española de Cardiología, 74*(9), 790-799. https://doi.org/10.1016/j.recesp.2021.06.016
 
-Petticrew, M., y Roberts, H. (2006). *Systematic reviews in the social sciences: A practical guide*. Blackwell.
+Petticrew, M., y Roberts, H. (2006). *Systematic reviews in the social sciences: A practical guide*. Blackwell. https://doi.org/10.1002/9780470754887
 
 Rethlefsen, M. L., Kirtley, S., Waffenschmidt, S., et al. (2021). PRISMA-S: An extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. *Systematic Reviews, 10*, 39. https://doi.org/10.1186/s13643-020-01542-z
 
@@ -80,7 +80,7 @@ Walters, W. H., y Wilder, E. I. (2023). Fabrication and errors in the bibliograp
 
 Wildridge, V., y Bell, L. (2002). How CLIP became ECLIPSE: A mnemonic to assist in searching for health policy/management information. *Health Information and Libraries Journal, 19*(2), 113-115. https://doi.org/10.1046/j.1471-1842.2002.00378.x
 
-Wineburg, S., y McGrew, S. (2019). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. *Teachers College Record, 121*(11), 1-40.
+Wineburg, S., y McGrew, S. (2019). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. *Teachers College Record, 121*(11), 1-40. https://doi.org/10.1177/016146811912101102
 
 Wohlin, C. (2014). Guidelines for snowballing in systematic literature studies and a replication in software engineering. En *Proceedings of the 18th International Conference on Evaluation and Assessment in Software Engineering* (artículo 38). ACM. https://doi.org/10.1145/2601248.2601268
 

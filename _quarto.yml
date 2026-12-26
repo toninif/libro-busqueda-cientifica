@@ -46,15 +46,19 @@ book:
         - capitulos/10-inteligencia-artificial.qmd
         - capitulos/11-evaluar-fuentes.qmd
         - capitulos/12-gestionar-y-escribir.qmd
-  appendices:
-    - anexos/A-plantillas.qmd
-    - anexos/B-glosario.qmd
-    - anexos/C-recursos.qmd
-    - anexos/D-bibliografia.qmd
+    - part: "Anexos"
+      chapters:
+        - anexos/A-plantillas.qmd
+        - anexos/B-glosario.qmd
+        - anexos/C-recursos.qmd
+        - anexos/D-bibliografia.qmd
 
 # Los capítulos y secciones ya llevan su numeración en el título
 # ("Capítulo 5", "5.4"), a la que remite el texto.
 number-sections: false
+
+# Las direcciones web escritas tal cual se convierten en enlaces
+from: markdown+autolink_bare_uris
 
 format:
   html:
