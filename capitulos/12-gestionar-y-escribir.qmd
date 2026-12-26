@@ -163,7 +163,7 @@ Cómo parafrasear bien: leé el fragmento, cerralo, escribí la idea con tus pal
 ## Actividad
 
 1. Instalá Zotero (o el gestor que prefieras) con su conector y su complemento para tu procesador de texto.
-2. Exportá los resultados de una de tus búsquedas en formato RIS, importalos y eliminá los duplicados.
+2. Exportá los resultados de una de tus búsquedas en formato RIS, importalos y eliminá los duplicados. Sin suscripción ni cuenta podés hacerlo en SciELO (*Exportar → RIS*) y en PubMed (*Send to → Citation manager*, que baja un archivo `.nbib` que Zotero también importa). OpenAlex deja buscar sin cuenta, pero para exportar pide crear una gratuita.
 3. Completá la matriz de antecedentes con al menos cinco estudios.
 4. Escribí un párrafo de síntesis que agrupe al menos tres de esos estudios y termine señalando un vacío.
 5. Intercambiá el párrafo con un compañero o compañera y revisen: ¿sintetiza o enumera?

@@ -213,7 +213,7 @@ La IA es un buen **asistente de investigación**, no un buen **investigador**. T
 ## Actividad
 
 1. Usá el *prompt* de la sección 10.6 para generar términos bilingües para tu pregunta. Verificá cada descriptor sugerido en el tesauro correspondiente. ¿Cuántos existían tal cual?
-2. Hacé la misma pregunta en un buscador académico con IA y en tu cadena booleana en Scopus o Web of Science. Compará los diez primeros resultados: ¿cuántos coinciden? ¿Cuántos están en español?
+2. Hacé la misma pregunta en un buscador académico con IA y en tu cadena booleana en Scopus o Web of Science. Compará los diez primeros resultados: ¿cuántos coinciden? ¿Cuántos están en español? Si no tenés acceso a esas bases, hacé las dos búsquedas en OpenAlex: en *Search options* (el botón con tres puntos) elegí *Semantic (beta)* para escribir la pregunta y *Boolean* para pegar la cadena. Si la búsqueda semántica avisa que está saturada, esperá un minuto y probá de nuevo.
 3. Pedile a un asistente general, **sin búsqueda web**, cinco referencias sobre tu tema. Verificá cada una con el protocolo de la sección 10.8. Anotá cuántas existen, cuántas tienen errores y cuántas son inventadas.
 4. Redactá la declaración de uso de IA para tu trabajo.
 

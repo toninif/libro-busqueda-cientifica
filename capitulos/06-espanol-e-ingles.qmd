@@ -155,7 +155,7 @@ Como estas bases indizan principalmente en inglés, una cadena en español devue
 A veces el objetivo específico es encontrar antecedentes de un contexto geográfico:
 
 - Agregá un bloque de concepto geográfico: `(Argentina OR "Latin America" OR Latinoamérica OR "América Latina" OR Chile OR Uruguay OR ...)`.
-- En Scopus y Web of Science podés filtrar por **país de afiliación** de los autores (no es lo mismo que el país donde se hizo el estudio, pero se aproxima).
+- En Scopus y Web of Science podés filtrar por **país de afiliación** de los autores (no es lo mismo que el país donde se hizo el estudio, pero se aproxima). OpenAlex, que es gratuita, tiene el mismo filtro en *more → Geo → Country*.
 - Las bases regionales ya están sesgadas a favor de la región: usalas como fuente principal para este objetivo.
 
 ## 6.10 Reportar los idiomas en el método
@@ -188,6 +188,6 @@ Los traductores automáticos y los asistentes de IA son hoy muy buenos para **le
 
 1. Completá una tabla de términos bilingüe (español-inglés, y portugués si corresponde) para los conceptos de tu pregunta. Usá al menos un tesauro multilingüe.
 2. Buscá tu tema en SciELO solo en español y luego con la cadena bilingüe. Compará la cantidad de resultados.
-3. Buscá tu tema en Scopus en español y en inglés. ¿Qué diferencia observás? Filtrá los resultados en inglés por país (Argentina u otro de la región): ¿aparecen estudios que no habías visto?
+3. Buscá tu tema en Scopus en español y en inglés. ¿Qué diferencia observás? Filtrá los resultados en inglés por país (Argentina u otro de la región): ¿aparecen estudios que no habías visto? Si no tenés acceso a Scopus, hacelo en OpenAlex: corré primero la cadena en inglés y después la cadena en español, anotá los dos totales y repetí las dos búsquedas con el filtro *more → Geo → Country*. OpenAlex reúne muchos registros en español, así que fijate también qué estudios de la región aparecen solo con la cadena en español.
 4. Identificá en tu campo dos términos que se traduzcan de forma engañosa o que tengan varios equivalentes en inglés.
 
