@@ -38,7 +38,7 @@ Cubren todas las áreas del conocimiento. Son el punto de partida de casi cualqu
 - **Dimensions**, **Lens.org** y **OpenAlex**. Alternativas más recientes, con versiones gratuitas o totalmente abiertas. OpenAlex es un índice abierto de la producción científica mundial muy usado por otras herramientas, incluidas varias de las que usan inteligencia artificial (capítulo 10).
 
 ::: {.callout-tip}
-En Argentina, muchas instituciones acceden a revistas y bases de suscripción (ScienceDirect, SpringerLink, Wiley, JSTOR y otras) a través de la **Biblioteca Electrónica de Ciencia y Tecnología**. En diciembre de 2026, su listado de recursos no incluye Scopus ni Web of Science. Preguntá en tu biblioteca si tu universidad está adherida, si contrata esas dos bases por su cuenta y cómo se accede desde fuera del campus (VPN, *proxy* o usuario institucional). Si no tenés acceso, podés hacer la búsqueda multidisciplinaria en OpenAlex, Lens.org o Dimensions.
+En Argentina, muchas instituciones acceden a revistas y bases de suscripción (ScienceDirect, SpringerLink, Wiley, JSTOR y otras) a través de la **Biblioteca Electrónica de Ciencia y Tecnología**. En diciembre de 2026, su listado de recursos no incluye Scopus ni Web of Science. Preguntá en tu biblioteca si tu universidad está adherida, si contrata esas dos bases por su cuenta y cómo se accede desde fuera del campus (VPN, *proxy* o usuario institucional). Si no tenés acceso, podés hacer la búsqueda multidisciplinaria en OpenAlex, Lens.org o Dimensions. Todas las actividades de este libro que mencionan Scopus o Web of Science incluyen un camino gratuito para completarlas.
 :::
 
 ## 3.3 Bases de datos por disciplina

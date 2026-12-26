@@ -196,7 +196,7 @@ En el próximo capítulo vamos a combinar estas columnas en una cadena de búsqu
 ## Actividad
 
 1. Para cada concepto de tu pregunta, buscá si existe un descriptor en el tesauro de tu disciplina (MeSH, DeCS, APA, ERIC o UNESCO). Anotá el descriptor, su nota de alcance y tres términos de entrada.
-2. Buscá un artículo muy relevante para tu tema en una base con tesauro y copiá los descriptores que le asignaron.
-3. Hacé la misma búsqueda simple en "todos los campos" y en "título, resumen y palabras clave". Compará la cantidad y la pertinencia de los primeros veinte resultados.
+2. Buscá un artículo muy relevante para tu tema en una base con tesauro (PubMed, ERIC y LILACS son gratuitas) y copiá los descriptores que le asignaron.
+3. Hacé la misma búsqueda simple en "todos los campos" y en "título, resumen y palabras clave". Compará la cantidad y la pertinencia de los primeros veinte resultados. En PubMed, que es gratuita, probá primero con `[all]` y después con `[tiab]` (por ejemplo, `mindfulness[all]` y `mindfulness[tiab]`).
 4. Probá un truncamiento en tu tema y anotá qué variantes recupera. ¿Alguna es irrelevante?
 

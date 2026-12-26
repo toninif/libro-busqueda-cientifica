@@ -161,6 +161,18 @@ AND (mindful* OR meditat* OR MBSR OR "mindfulness-based stress reduction")
 AND (stress OR distress OR burnout))
 ```
 
+**OpenAlex** (gratuita, no hace falta crear una cuenta para buscar):
+
+```text
+("university students" OR "college students" OR undergraduate OR "higher education")
+AND (mindfulness OR mindful OR meditation OR MBSR)
+AND (stress OR distress OR burnout)
+```
+
+::: {.callout-tip title="Si no tenés acceso a Scopus ni a Web of Science"}
+Usá la versión de **OpenAlex** (<https://openalex.org>). Busca por defecto en título, resumen y palabras clave, como `TITLE-ABS-KEY` en Scopus, y reconoce las terminaciones de cada palabra por su cuenta, por eso la cadena no lleva asteriscos. Si agregás uno, la búsqueda funciona, pero deja de reconocer terminaciones en los demás términos.
+:::
+
 **APA PsycInfo en EBSCOhost** (combinando descriptores `DE` y palabras en título `TI` y resumen `AB`):
 
 ```text
@@ -200,6 +212,8 @@ Existen herramientas que convierten automáticamente la sintaxis de una base a o
 | Proximidad | `"a b"[tiab:~n]` | `W/n`, `PRE/n` | `NEAR/n` | `Nn`, `Wn` | No |
 | Título/resumen | `[tiab]` | `TITLE-ABS-KEY()` / `TITLE-ABS()` | `TS=` / `TI=` / `AB=` | `TI`, `AB` | `intitle:` (solo título) |
 | Vocabulario controlado | `[Mesh]` | `INDEXTERMS()` | — (no tiene tesauro general) | `DE` o `SU` (según la base) | — |
+
+En **OpenAlex** se usan `AND`, `OR` y `NOT` en mayúsculas, comillas para las frases y `"academic stress"~3` para la proximidad. Los campos no se escriben en la cadena, se eligen en *Search options* (el botón con tres puntos).
 
 Estas convenciones cambian con el tiempo. Ante la duda, consultá la ayuda de cada base (*Search tips*, *Help*, *Syntax*).
 
@@ -276,7 +290,7 @@ Las bases ofrecen filtros por año, idioma, tipo de documento, área temática, 
 ## Actividad
 
 1. Con la tabla de conceptos de tu tema, armá una cadena general siguiendo los pasos de la sección 5.4.
-2. Adaptala a dos bases de datos distintas (por ejemplo, Scopus y una base regional). Registrá ambas en la bitácora con la cantidad de resultados.
+2. Adaptala a dos bases de datos distintas (por ejemplo, Scopus y una base regional). Si no tenés acceso a Scopus, usá OpenAlex, con la cadena de la sección 5.5 como modelo. Registrá ambas en la bitácora con la cantidad de resultados.
 3. Elegí cinco artículos que ya sepas que son relevantes y verificá si tu cadena los recupera. Si alguno falta, averiguá por qué y corregí la cadena.
 4. Probá quitar uno de los conceptos. ¿Cuánto cambia la cantidad de resultados? ¿Y la pertinencia de los primeros veinte?
 
