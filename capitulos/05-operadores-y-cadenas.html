@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-e8095de49e5089c8f049b1de2731477f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-bbec21612617d804920ac2db0067e49e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-beb226ac0d008328b231d2ac158456dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-bbec21612617d804920ac2db0067e49e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-aaf3f5f15a5e22ac1dd965b4c51bbd11.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-a3fa3ab23e1503bc3a607dcd85c726f8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-aaf3f5f15a5e22ac1dd965b4c51bbd11.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -750,6 +750,23 @@ AND ("Stress, Psychological"[Mesh] OR stress[tiab] OR distress[tiab]
 <pre class="text"><code>TS=(("university student*" OR "college student*" OR undergraduate* OR "higher education")
 AND (mindful* OR meditat* OR MBSR OR "mindfulness-based stress reduction")
 AND (stress OR distress OR burnout))</code></pre>
+<p><strong>OpenAlex</strong> (gratuita, no hace falta crear una cuenta para buscar):</p>
+<pre class="text"><code>("university students" OR "college students" OR undergraduate OR "higher education")
+AND (mindfulness OR mindful OR meditation OR MBSR)
+AND (stress OR distress OR burnout)</code></pre>
+<div class="callout callout-style-default callout-tip callout-titled" title="Si no tenés acceso a Scopus ni a Web of Science">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Pista</span>Si no tenés acceso a Scopus ni a Web of Science
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Usá la versión de <strong>OpenAlex</strong> (<a href="https://openalex.org" class="uri">https://openalex.org</a>). Busca por defecto en título, resumen y palabras clave, como <code>TITLE-ABS-KEY</code> en Scopus, y reconoce las terminaciones de cada palabra por su cuenta, por eso la cadena no lleva asteriscos. Si agregás uno, la búsqueda funciona, pero deja de reconocer terminaciones en los demás términos.</p>
+</div>
+</div>
 <p><strong>APA PsycInfo en EBSCOhost</strong> (combinando descriptores <code>DE</code> y palabras en título <code>TI</code> y resumen <code>AB</code>):</p>
 <pre class="text"><code>(DE "College Students" OR TI ("university student*" OR "college student*" OR undergraduate*)
   OR AB ("university student*" OR "college student*" OR undergraduate*))
@@ -863,6 +880,7 @@ AND (TI (stress OR distress OR burnout) OR AB (stress OR distress OR burnout))</
 </tr>
 </tbody>
 </table>
+<p>En <strong>OpenAlex</strong> se usan <code>AND</code>, <code>OR</code> y <code>NOT</code> en mayúsculas, comillas para las frases y <code>"academic stress"~3</code> para la proximidad. Los campos no se escriben en la cadena, se eligen en <em>Search options</em> (el botón con tres puntos).</p>
 <p>Estas convenciones cambian con el tiempo. Ante la duda, consultá la ayuda de cada base (<em>Search tips</em>, <em>Help</em>, <em>Syntax</em>).</p>
 </section>
 <section id="es-buena-mi-cadena-sensibilidad-y-precisión" class="level2">
@@ -1023,7 +1041,7 @@ Pista
 <h2 class="anchored" data-anchor-id="actividad">Actividad</h2>
 <ol type="1">
 <li>Con la tabla de conceptos de tu tema, armá una cadena general siguiendo los pasos de la sección 5.4.</li>
-<li>Adaptala a dos bases de datos distintas (por ejemplo, Scopus y una base regional). Registrá ambas en la bitácora con la cantidad de resultados.</li>
+<li>Adaptala a dos bases de datos distintas (por ejemplo, Scopus y una base regional). Si no tenés acceso a Scopus, usá OpenAlex, con la cadena de la sección 5.5 como modelo. Registrá ambas en la bitácora con la cantidad de resultados.</li>
 <li>Elegí cinco artículos que ya sepas que son relevantes y verificá si tu cadena los recupera. Si alguno falta, averiguá por qué y corregí la cadena.</li>
 <li>Probá quitar uno de los conceptos. ¿Cuánto cambia la cantidad de resultados? ¿Y la pertinencia de los primeros veinte?</li>
 </ol>
