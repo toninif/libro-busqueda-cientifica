@@ -187,14 +187,38 @@ table {
   }
 }
 
-// En pantallas angostas, las tablas anchas se desplazan dentro de su marco
-// y las direcciones y cadenas largas se parten en varios renglones
-@media (max-width: 767.98px) {
+// Las tablas anchas se desplazan dentro de su marco en vez de salirse de la
+// página: las de cinco columnas o más siempre, y todas en pantallas medianas
+// y chicas
+main table:has(th:nth-child(5)) {
+  display: block;
+  overflow-x: auto;
+}
+
+@media (max-width: 991.98px) {
   main table {
     display: block;
     overflow-x: auto;
   }
+}
 
+// La barra queda siempre a la vista, para que se note que hay más columnas
+main table::-webkit-scrollbar {
+  height: 0.6rem;
+}
+
+main table::-webkit-scrollbar-track {
+  background-color: rgba($linea, 0.35);
+}
+
+main table::-webkit-scrollbar-thumb {
+  background-color: $tinta-suave;
+  border-radius: 0.3rem;
+}
+
+// En pantallas angostas, las direcciones y cadenas largas se parten en
+// varios renglones
+@media (max-width: 767.98px) {
   main p,
   main li {
     overflow-wrap: anywhere;
