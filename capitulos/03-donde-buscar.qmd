@@ -38,7 +38,7 @@ Cubren todas las áreas del conocimiento. Son el punto de partida de casi cualqu
 - **Dimensions**, **Lens.org** y **OpenAlex**. Alternativas más recientes, con versiones gratuitas o totalmente abiertas. OpenAlex es un índice abierto de la producción científica mundial muy usado por otras herramientas, incluidas varias de las que usan inteligencia artificial (capítulo 10).
 
 ::: {.callout-tip}
-En Argentina, muchas instituciones acceden a Scopus, Web of Science y otras colecciones a través de la **Biblioteca Electrónica de Ciencia y Tecnología**. Preguntá en tu biblioteca si tu universidad está adherida y cómo se accede desde fuera del campus (VPN, *proxy* o usuario institucional).
+En Argentina, muchas instituciones acceden a revistas y bases de suscripción (ScienceDirect, SpringerLink, Wiley, JSTOR y otras) a través de la **Biblioteca Electrónica de Ciencia y Tecnología**. En diciembre de 2026, su listado de recursos no incluye Scopus ni Web of Science. Preguntá en tu biblioteca si tu universidad está adherida, si contrata esas dos bases por su cuenta y cómo se accede desde fuera del campus (VPN, *proxy* o usuario institucional). Si no tenés acceso, podés hacer la búsqueda multidisciplinaria en OpenAlex, Lens.org o Dimensions.
 :::
 
 ## 3.3 Bases de datos por disciplina
@@ -53,7 +53,7 @@ Las bases disciplinares suelen tener **vocabulario controlado** (un tesauro prop
 | Ciencias sociales | Sociological Abstracts, JSTOR, CLACSO (biblioteca virtual) | Tesauros propios |
 | Economía y gestión | EconLit, Business Source, ABI/INFORM, RePEc (gratuita) | JEL (clasificación) |
 | Comunicación | Communication & Mass Media Complete | Tesauro propio |
-| Ingeniería e informática | IEEE Xplore, ACM Digital Library, Engineering Village (Compendex), dblp | INSPEC, ACM CCS |
+| Ingeniería e informática | IEEE Xplore, ACM Digital Library, Engineering Village (Compendex), dblp | Tesauros propios (Compendex, IEEE), ACM CCS (clasificación) |
 | Arquitectura, arte y diseño | Avery Index, Art & Architecture Source | Art & Architecture Thesaurus (Getty) |
 | Derecho | Bases jurídicas nacionales, HeinOnline, vLex | Varía |
 
@@ -73,7 +73,7 @@ La producción científica de América Latina, España y Portugal está **subrep
 | **Dialnet** | Portal bibliográfico de la Universidad de La Rioja (España). | Artículos, capítulos y tesis de España y, cada vez más, de América Latina. |
 | **Latindex** | Sistema regional de información sobre revistas. | Verificar si una revista cumple criterios editoriales (Catálogo). No es un buscador de artículos. |
 | **Biblat** | Bibliografía latinoamericana (UNAM), heredera de las bases CLASE y PERIÓDICA. | Revistas latinoamericanas de ciencias sociales y ciencias exactas. |
-| **La Referencia** | Red federada de repositorios de América Latina. | Tesis y artículos depositados en repositorios de la región. |
+| **LA Referencia** | Red federada de repositorios de América Latina. | Tesis y artículos depositados en repositorios de la región. |
 | **Repositorios nacionales** | En Argentina: el Sistema Nacional de Repositorios Digitales (SNRD), CONICET Digital y los repositorios de cada universidad. | Tesis, artículos y documentos de investigadores argentinos. |
 | **CLACSO** | Biblioteca virtual del Consejo Latinoamericano de Ciencias Sociales. | Libros, documentos de trabajo y literatura gris de ciencias sociales. |
 
@@ -129,7 +129,7 @@ La *vía dorada* es la publicación en revistas de acceso abierto (por ejemplo, 
 
 ## 3.7 Tesis, preprints y literatura gris
 
-- **Tesis.** Además de los repositorios nacionales y La Referencia, existen buscadores internacionales como **OATD** (*Open Access Theses and Dissertations*), **NDLTD**, **ProQuest Dissertations & Theses** (suscripción) y **TESEO** (tesis doctorales de España).
+- **Tesis.** Además de los repositorios nacionales y LA Referencia, existen buscadores internacionales como **OATD** (*Open Access Theses and Dissertations*), **NDLTD**, **ProQuest Dissertations & Theses** (suscripción) y **TESEO** (tesis doctorales de España).
 - **Preprints.** Servidores como **arXiv** (física, matemática, informática), **PsyArXiv** (psicología), **SocArXiv** (ciencias sociales), **medRxiv** (salud) y **SciELO Preprints**.
 - **Literatura gris.** Informes y documentos de organismos como la **CEPAL**, la **OPS/OMS** (repositorio IRIS), la **UNESCO** (UNESDOC), el **Banco Mundial**, ministerios y agencias estatales. Se desarrolla en el capítulo 9.
 

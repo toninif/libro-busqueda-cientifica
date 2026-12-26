@@ -39,16 +39,19 @@ Un tesauro es un vocabulario organizado jerárquicamente. Cada entrada suele inc
 Ejemplo simplificado de una rama del árbol de MeSH (la ubicación completa de cada término se consulta en el *MeSH Browser*; un mismo descriptor puede aparecer en más de una rama):
 
 ```text
-Therapeutics
-  └─ Complementary Therapies
-       └─ Mind-Body Therapies
-            ├─ Meditation
+Psychotherapy
+  └─ Behavior Therapy
+       └─ Cognitive Behavioral Therapy
             └─ Mindfulness
+                 ├─ Mindfulness-Based Cognitive Therapy
+                 └─ Mindfulness-Based Stress Reduction
 ```
+
+*Mindfulness* figura también en una segunda rama, la de los procesos mentales (*Mental Processes*). *Meditation*, en cambio, está en otra parte del árbol, dentro de *Mind-Body Therapies*. Por eso, para el caso guía hacen falta los dos descriptores.
 
 ### Explosión y foco
 
-- **Explotar** (*explode*) un descriptor significa buscarlo **junto con todos los términos más específicos** que cuelgan de él. En PubMed, la explosión es automática al buscar un término MeSH; para evitarla se usa `[Mesh:NoExp]`.
+- **Explotar** (*explode*) un descriptor significa buscarlo **junto con todos los términos más específicos** que cuelgan de él. En PubMed, la explosión es automática al buscar un término MeSH: `"Mindfulness"[Mesh]` recupera también lo indizado con los dos descriptores que cuelgan de él. Para evitarla se usa `[Mesh:NoExp]`.
 - **Foco o tema principal** (*major topic*) restringe a los artículos donde el descriptor es un tema central y no secundario. En PubMed: `[Majr]`. Aumenta la precisión, pero puede hacer perder estudios.
 
 ### Principales tesauros
@@ -63,7 +66,7 @@ Therapeutics
 | **Tesauro de la UNESCO** | Varios catálogos y repositorios | Español, inglés, francés, ruso y árabe | Educación, ciencia, cultura, comunicación, ciencias sociales |
 | **Art & Architecture Thesaurus** | Avery, catálogos de arte | Inglés (con equivalentes en otros idiomas) | Arte, arquitectura, diseño |
 
-::: {.callout-tip title="DeCS es un diccionario técnico trilingüe"}
+::: {.callout-tip title="DeCS es un diccionario técnico multilingüe"}
 Aunque no busques en LILACS, podés usar DeCS para averiguar cómo se dice un concepto de salud en inglés y en portugués, y cuál es su descriptor MeSH equivalente. Es una de las herramientas más útiles para la búsqueda bilingüe (capítulo 6).
 :::
 
@@ -71,7 +74,7 @@ Aunque no busques en LILACS, podés usar DeCS para averiguar cómo se dice un co
 
 1. **Buscá en el tesauro directamente.** Casi todas las bases tienen un enlace (*MeSH Database*, *Thesaurus*, *Subject Terms*). Escribí tu concepto y leé la nota de alcance.
 2. **Mirá los descriptores de un artículo perla.** Abrí el registro completo de un artículo muy relevante: verás los descriptores que le asignaron. Esos son buenos candidatos.
-3. **Usá herramientas de apoyo.** En salud, **MeSH on Demand** sugiere descriptores a partir de un texto (por ejemplo, tu pregunta o un resumen) y el **Yale MeSH Analyzer** compara los descriptores de varios artículos a la vez.
+3. **Usá herramientas de apoyo.** En salud, **MeSH on Demand** sugiere descriptores a partir de un texto (por ejemplo, tu pregunta o un resumen) y el **Yale MeSH Analyzer** compara los descriptores de varios artículos a la vez. *MeSH on Demand* trabaja con la versión 2024 del tesauro, así que no propone los descriptores agregados después.
 4. **Revisá la cadena de una revisión sistemática.** Las revisiones publicadas suelen incluir su estrategia completa en un anexo: es una fuente excelente de términos ya probados.
 
 ::: {.callout-warning title="Error frecuente: inventar descriptores"}
@@ -122,7 +125,7 @@ alumn*     → alumno, alumna, alumnos, alumnas
 
 Reglas prácticas:
 
-- **No trunques demasiado pronto.** `ed*` recupera miles de palabras irrelevantes; `cat*` recupera *cat*, *catalog*, *category*, *catholic*...
+- **No trunques demasiado pronto.** `ed*` recupera miles de palabras irrelevantes; `cat*` recupera *cat*, *catalog*, *category*, *catholic*... PubMed directamente exige al menos cuatro letras antes del asterisco.
 - **Revisá qué recupera.** Algunas bases muestran las variantes; si no, mirá los primeros resultados.
 - **El truncamiento es muy útil en español** para cubrir género y número: `niñ*` recupera *niño, niña, niños, niñas, niñez*.
 - **Truncar puede desactivar otras funciones.** En PubMed, un término truncado no se asigna automáticamente a MeSH (*Automatic Term Mapping*).
@@ -136,7 +139,7 @@ Los **comodines** reemplazan uno o más caracteres dentro de una palabra. Su fun
 | Scopus | `?` = exactamente un carácter | `wom?n` → *woman, women* |
 | Web of Science | `?` = un carácter; `$` = cero o un carácter | `behavio$r` → *behavior, behaviour* |
 | EBSCOhost | `?` = un carácter; `#` = cero o un carácter | `colo#r` → *color, colour* |
-| PubMed | No admite comodines internos | Escribí ambas formas: `behavior OR behaviour` |
+| PubMed | `*` = cero o más caracteres, con al menos cuatro letras antes | `behavio*r` → *behavior, behaviour* |
 
 ::: {.callout-tip}
 Si no estás seguro de cómo funciona un comodín en una base, **escribí las variantes explícitamente con `OR`**. Es más largo pero no falla y funciona en todas partes: `(behavior OR behaviour)`, `(organization OR organisation)`, `(pediatric OR paediatric)`.

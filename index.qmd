@@ -68,7 +68,7 @@ Cada capítulo termina con un **resumen** y una **actividad** para practicar.
 
 Las bases de datos cambian sus interfaces, las revistas cambian de editorial y las herramientas de inteligencia artificial aparecen, se transforman y desaparecen a gran velocidad. Por eso la guía se concentra en **principios** que duran (cómo pensar una búsqueda, cómo combinar términos, cómo documentar lo que se hizo) y menciona herramientas concretas como ejemplos. Si una pantalla no se ve igual que en la descripción, buscá la sección de ayuda (*Help*, *Search tips*) de la base: casi todas explican su sintaxis en una página.
 
-El capítulo de inteligencia artificial está actualizado a **septiembre de 2026**.
+El capítulo de inteligencia artificial está actualizado a **diciembre de 2026**.
 
 ## Pedir ayuda también es una estrategia
 

@@ -9,7 +9,7 @@
 - a verificar lo que produce una IA y a declarar su uso.
 
 ::: {.callout-note}
-Este capítulo está actualizado a **septiembre de 2026**. Las herramientas de IA cambian muy rápido: algunas de las que se mencionan pueden cambiar de nombre, de funciones o de condiciones de acceso. Por eso el capítulo se organiza por **tipos de herramientas y usos**, que cambian mucho más lentamente que los productos concretos.
+Este capítulo está actualizado a **diciembre de 2026**. Las herramientas de IA cambian muy rápido: algunas de las que se mencionan pueden cambiar de nombre, de funciones o de condiciones de acceso. Por eso el capítulo se organiza por **tipos de herramientas y usos**, que cambian mucho más lentamente que los productos concretos.
 :::
 
 ---
@@ -37,14 +37,14 @@ Toda referencia y todo dato que venga de una IA se verifica **en la fuente origi
 
 ## 10.3 Tipos de herramientas
 
-| Tipo | Qué hace | Ejemplos (septiembre de 2026) |
+| Tipo | Qué hace | Ejemplos (diciembre de 2026) |
 |---|---|---|
 | **Asistentes generales** | Conversan sobre cualquier tema. Con búsqueda web o modos de "investigación profunda" (*deep research*), recorren muchas fuentes y producen un informe con citas. | ChatGPT, Claude, Gemini, Copilot, Perplexity |
 | **Buscadores académicos con IA** | Buscan en índices académicos (a menudo Semantic Scholar u OpenAlex) a partir de preguntas en lenguaje natural; resumen y extraen datos de los artículos. | Elicit, Consensus, SciSpace, Undermind, Semantic Scholar |
 | **IA dentro de bases tradicionales** | Asistentes integrados en bases de datos de suscripción, que responden preguntas usando solo el contenido de esa base. | Scopus AI, Web of Science Research Assistant, funciones de IA en plataformas como EBSCO o ProQuest |
 | **Análisis del contexto de las citas** | Muestran *cómo* se cita un artículo: si otros trabajos lo apoyan, lo discuten o solo lo mencionan. | Scite |
 | **Mapas y recomendación** | A partir de artículos semilla, recomiendan trabajos relacionados (capítulo 9). | ResearchRabbit, Litmaps, Connected Papers, Inciteful |
-| **Lectura asistida** | Responden preguntas sobre los documentos que les das (PDF, notas), citando el pasaje. | NotebookLM, funciones de "chatear con el PDF" en muchos asistentes y gestores |
+| **Lectura asistida** | Responden preguntas sobre los documentos que les das (PDF, notas), citando el pasaje. | Gemini Notebook (antes NotebookLM), funciones de "chatear con el PDF" en muchos asistentes y gestores |
 | **Cribado asistido** | Aprenden de tus decisiones de inclusión y exclusión y priorizan los registros más probablemente relevantes. | ASReview, funciones de IA de Rayyan y Covidence |
 
 ## 10.4 Búsqueda semántica y búsqueda booleana
@@ -132,8 +132,8 @@ tomaste. Si un dato no figura, escribí "no informado".
 Pedir que **cite textualmente el pasaje** de donde sale cada dato hace mucho más fácil verificar la respuesta: buscás la frase en el PDF y comprobás que esté y que diga eso.
 :::
 
-::: {.callout-warning title="Nunca le pidas a un asistente 'diez referencias sobre X'"}
-para copiarlas en tu trabajo. Aunque use búsqueda web, puede mezclar datos de artículos distintos o describir mal lo que dicen. Usá las herramientas de IA para **encontrar** artículos, pero cada referencia que cites tiene que haber pasado por tus manos: localizada en una base o en el sitio de la revista, y leída.
+::: {.callout-warning title="Nunca le pidas a un asistente 'diez referencias sobre X' para copiarlas en tu trabajo"}
+Aunque use búsqueda web, puede mezclar datos de artículos distintos o describir mal lo que dicen. Usá las herramientas de IA para **encontrar** artículos, pero cada referencia que cites tiene que haber pasado por tus manos: localizada en una base o en el sitio de la revista, y leída.
 :::
 
 ## 10.7 Riesgos que hay que conocer
@@ -166,8 +166,11 @@ Antes de usar algo que produjo una herramienta de IA, respondé:
 En 2025, cuatro de las principales organizaciones dedicadas a la síntesis de evidencia —Cochrane, la Campbell Collaboration, JBI y la Collaboration for Environmental Evidence— publicaron una declaración conjunta sobre el uso de IA en revisiones, en la que adhieren a las recomendaciones **RAISE** (*Responsible use of AI in evidence SynthEsis*) (Flemyng et al., 2025). Sus ideas centrales, que también sirven para un trabajo estudiantil:
 
 - **Quien hace la revisión es responsable** de ella, incluida la decisión de usar IA.
-- La IA puede **asistir** en tareas como el diseño de la búsqueda, la priorización del cribado o la extracción de datos, **siempre con supervisión humana** y solo si no compromete el rigor metodológico.
+- La IA puede **asistir** en distintas tareas de la revisión, **siempre con supervisión humana** y solo si no compromete el rigor metodológico.
 - Las herramientas deben estar **evaluadas** para la tarea en la que se usan, y su uso debe **reportarse** con detalle (qué herramienta, qué versión, para qué, cómo se verificó).
+
+A esas ideas, esta guía suma dos recomendaciones:
+
 - La búsqueda principal sigue apoyándose en **estrategias booleanas reproducibles** en bases de datos documentadas.
 - En el cribado con aprendizaje activo (como ASReview), hay que definir y reportar **cuándo se detuvo** la revisión manual y por qué (por ejemplo, después de una cantidad determinada de registros irrelevantes consecutivos).
 
@@ -179,7 +182,7 @@ Una declaración útil dice **qué herramienta**, **para qué tarea** y **cómo 
 
 > *Se utilizó un asistente de inteligencia artificial generativa (nombre de la herramienta, versión, fecha de uso) para generar una lista inicial de sinónimos en español, inglés y portugués y para adaptar la sintaxis de la estrategia de búsqueda de PubMed a Scopus y Web of Science. Todos los descriptores se verificaron en los tesauros MeSH y DeCS, y todas las estrategias se ejecutaron y revisaron manualmente. No se utilizó IA para seleccionar estudios ni para redactar el texto.*
 
-Para citar una herramienta de IA en formato APA, la American Psychological Association publicó lineamientos en su blog de estilo (McAdoo, 2023).
+Para citar una herramienta de IA en formato APA, la American Psychological Association publicó lineamientos en su blog de estilo (McAdoo et al., 2025).
 
 ---
 

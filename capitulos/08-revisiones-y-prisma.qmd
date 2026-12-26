@@ -209,7 +209,7 @@ PRISMA 2020 distingue tres unidades: un **registro** es una referencia en una ba
 :::
 
 ::: {.callout-tip title="Herramientas para dibujar el diagrama"}
-El sitio oficial de PRISMA ofrece plantillas editables. También existe una aplicación web gratuita basada en el paquete *PRISMA2020* de R (Haddaway et al., 2022) que genera el diagrama a partir de los números. Y herramientas como Rayyan o Covidence llevan la cuenta automáticamente.
+El sitio oficial de PRISMA ofrece plantillas editables. También existe una aplicación web gratuita basada en el paquete *PRISMA2020* de R (Haddaway et al., 2022) que genera el diagrama a partir de los números. Y plataformas como Covidence, o Rayyan en sus planes pagos, llevan la cuenta automáticamente.
 :::
 
 ::: {.callout-warning title="Error frecuente: números que no cierran"}
@@ -230,7 +230,7 @@ PRISMA tiene extensiones para situaciones específicas. Las más útiles para la
 | **PRISMA-Equity** | Revisiones centradas en la equidad. | — |
 
 ::: {.callout-tip title="PRISMA-S es la mejor lista de control para tu búsqueda"}
-, aunque no hagas una revisión sistemática formal. Si tu sección de método responde a sus ítems, cualquier lector puede reproducir tu búsqueda.
+Te sirve aunque no hagas una revisión sistemática formal. Si tu sección de método responde a sus ítems, cualquier lector puede reproducir tu búsqueda.
 :::
 
 ## 8.7 Herramientas para gestionar una revisión
@@ -238,7 +238,7 @@ PRISMA tiene extensiones para situaciones específicas. Las más útiles para la
 | Tarea | Herramientas |
 |---|---|
 | Gestión de referencias y duplicados | Zotero, Mendeley, EndNote (capítulo 12) |
-| Cribado colaborativo | **Rayyan** (versión gratuita; permite cribado ciego entre revisores; Ouzzani et al., 2016), **Covidence** (suscripción) |
+| Cribado colaborativo | **Rayyan** (versión gratuita con límites; permite cribado ciego entre revisores; Ouzzani et al., 2016), **Covidence** (suscripción) |
 | Cribado asistido por aprendizaje automático | **ASReview** (código abierto; ordena los registros según la probabilidad de ser relevantes a medida que se criban; van de Schoot et al., 2021), funciones de priorización en Rayyan y otras plataformas |
 | Extracción de datos | Planillas de cálculo, Covidence, formularios en línea |
 | Diagrama de flujo | Plantillas de PRISMA, aplicación *PRISMA2020* |
