@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-e8095de49e5089c8f049b1de2731477f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-860e87ae41dabe76a663c1efdd0f8936.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-69c9dbb93d3efb48ba33545d424ca74f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-860e87ae41dabe76a663c1efdd0f8936.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-bbec21612617d804920ac2db0067e49e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-beb226ac0d008328b231d2ac158456dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-bbec21612617d804920ac2db0067e49e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -396,7 +396,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Apéndices</span></a>
+ <span class="menu-text">Anexos</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Alternar sección">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -549,15 +549,17 @@ Clave del caso
 <li><strong>Términos relacionados.</strong></li>
 </ul>
 <p>Ejemplo simplificado de una rama del árbol de MeSH (la ubicación completa de cada término se consulta en el <em>MeSH Browser</em>; un mismo descriptor puede aparecer en más de una rama):</p>
-<pre class="text"><code>Therapeutics
-  └─ Complementary Therapies
-       └─ Mind-Body Therapies
-            ├─ Meditation
-            └─ Mindfulness</code></pre>
+<pre class="text"><code>Psychotherapy
+  └─ Behavior Therapy
+       └─ Cognitive Behavioral Therapy
+            └─ Mindfulness
+                 ├─ Mindfulness-Based Cognitive Therapy
+                 └─ Mindfulness-Based Stress Reduction</code></pre>
+<p><em>Mindfulness</em> figura también en una segunda rama, la de los procesos mentales (<em>Mental Processes</em>). <em>Meditation</em>, en cambio, está en otra parte del árbol, dentro de <em>Mind-Body Therapies</em>. Por eso, para el caso guía hacen falta los dos descriptores.</p>
 <section id="explosión-y-foco" class="level3">
 <h3 class="anchored" data-anchor-id="explosión-y-foco">Explosión y foco</h3>
 <ul>
-<li><strong>Explotar</strong> (<em>explode</em>) un descriptor significa buscarlo <strong>junto con todos los términos más específicos</strong> que cuelgan de él. En PubMed, la explosión es automática al buscar un término MeSH; para evitarla se usa <code>[Mesh:NoExp]</code>.</li>
+<li><strong>Explotar</strong> (<em>explode</em>) un descriptor significa buscarlo <strong>junto con todos los términos más específicos</strong> que cuelgan de él. En PubMed, la explosión es automática al buscar un término MeSH: <code>"Mindfulness"[Mesh]</code> recupera también lo indizado con los dos descriptores que cuelgan de él. Para evitarla se usa <code>[Mesh:NoExp]</code>.</li>
 <li><strong>Foco o tema principal</strong> (<em>major topic</em>) restringe a los artículos donde el descriptor es un tema central y no secundario. En PubMed: <code>[Majr]</code>. Aumenta la precisión, pero puede hacer perder estudios.</li>
 </ul>
 </section>
@@ -623,13 +625,13 @@ Clave del caso
 </tr>
 </tbody>
 </table>
-<div class="callout callout-style-default callout-tip callout-titled" title="DeCS es un diccionario técnico trilingüe">
+<div class="callout callout-style-default callout-tip callout-titled" title="DeCS es un diccionario técnico multilingüe">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Pista</span>DeCS es un diccionario técnico trilingüe
+<span class="screen-reader-only">Pista</span>DeCS es un diccionario técnico multilingüe
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -643,7 +645,7 @@ Clave del caso
 <ol type="1">
 <li><strong>Buscá en el tesauro directamente.</strong> Casi todas las bases tienen un enlace (<em>MeSH Database</em>, <em>Thesaurus</em>, <em>Subject Terms</em>). Escribí tu concepto y leé la nota de alcance.</li>
 <li><strong>Mirá los descriptores de un artículo perla.</strong> Abrí el registro completo de un artículo muy relevante: verás los descriptores que le asignaron. Esos son buenos candidatos.</li>
-<li><strong>Usá herramientas de apoyo.</strong> En salud, <strong>MeSH on Demand</strong> sugiere descriptores a partir de un texto (por ejemplo, tu pregunta o un resumen) y el <strong>Yale MeSH Analyzer</strong> compara los descriptores de varios artículos a la vez.</li>
+<li><strong>Usá herramientas de apoyo.</strong> En salud, <strong>MeSH on Demand</strong> sugiere descriptores a partir de un texto (por ejemplo, tu pregunta o un resumen) y el <strong>Yale MeSH Analyzer</strong> compara los descriptores de varios artículos a la vez. <em>MeSH on Demand</em> trabaja con la versión 2024 del tesauro, así que no propone los descriptores agregados después.</li>
 <li><strong>Revisá la cadena de una revisión sistemática.</strong> Las revisiones publicadas suelen incluir su estrategia completa en un anexo: es una fuente excelente de términos ya probados.</li>
 </ol>
 <div class="callout callout-style-default callout-warning callout-titled" title="Error frecuente: inventar descriptores">
@@ -726,7 +728,7 @@ student*   → student, students, student's
 alumn*     → alumno, alumna, alumnos, alumnas</code></pre>
 <p>Reglas prácticas:</p>
 <ul>
-<li><strong>No trunques demasiado pronto.</strong> <code>ed*</code> recupera miles de palabras irrelevantes; <code>cat*</code> recupera <em>cat</em>, <em>catalog</em>, <em>category</em>, <em>catholic</em>…</li>
+<li><strong>No trunques demasiado pronto.</strong> <code>ed*</code> recupera miles de palabras irrelevantes; <code>cat*</code> recupera <em>cat</em>, <em>catalog</em>, <em>category</em>, <em>catholic</em>… PubMed directamente exige al menos cuatro letras antes del asterisco.</li>
 <li><strong>Revisá qué recupera.</strong> Algunas bases muestran las variantes; si no, mirá los primeros resultados.</li>
 <li><strong>El truncamiento es muy útil en español</strong> para cubrir género y número: <code>niñ*</code> recupera <em>niño, niña, niños, niñas, niñez</em>.</li>
 <li><strong>Truncar puede desactivar otras funciones.</strong> En PubMed, un término truncado no se asigna automáticamente a MeSH (<em>Automatic Term Mapping</em>).</li>
@@ -766,8 +768,8 @@ alumn*     → alumno, alumna, alumnos, alumnas</code></pre>
 </tr>
 <tr class="even">
 <td>PubMed</td>
-<td>No admite comodines internos</td>
-<td>Escribí ambas formas: <code>behavior OR behaviour</code></td>
+<td><code>*</code> = cero o más caracteres, con al menos cuatro letras antes</td>
+<td><code>behavio*r</code> → <em>behavior, behaviour</em></td>
 </tr>
 </tbody>
 </table>
